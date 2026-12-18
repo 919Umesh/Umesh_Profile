@@ -1,46 +1,18 @@
 export const site = {
   name: "Umesh Shahi Thakuri",
-  title: "Flutter Developer",
+  title: "Software Engineer",
   location: "Kathmandu, Nepal",
   email: "thakuriumesh919@gmail.com",
   phone: "9868732774",
   description:
-    "Flutter Developer based in Kathmandu, building cross-platform mobile applications with clean architecture and scalable systems.",
+    "Software Engineer based in Kathmandu.",
 } as const;
-
-export const links = [
-  { label: "GitHub", href: "https://github.com/919Umesh" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/umesh-shahi-4a71b5324" },
-  { label: "Email", href: "mailto:thakuriumesh919@gmail.com" },
-] as const;
 
 export const hero = {
-  line1: "Flutter",
-  line2: "developer",
-  line3: "building",
-  line3End: "cross-platform apps.",
   intro:
     "I'm Umesh Shahi Thakuri, a software engineer with 30+ months of experience building cross-platform mobile applications. I care about clean architecture, performance, and delivering user-centric solutions.",
-  cta1: "View work",
   cta2: "Get in touch",
 } as const;
-
-export const techStack = [
-  "Flutter",
-  "Dart",
-  "BLoC",
-  "Provider",
-  "GetX",
-  "Firebase",
-  "Supabase",
-  "PostgreSQL",
-  "SQL Lite",
-  ".NET APIs",
-  "FlutterFlow",
-  "Git",
-  "Android Studio",
-  "Google Analytics",
-] as const;
 
 export type Project = {
   year: string;

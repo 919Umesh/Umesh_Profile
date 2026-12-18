@@ -19,9 +19,6 @@ export default function App() {
           </h1>
           <p className="hero-intro">{hero.intro}</p>
           <div className="hero-ctas">
-            <a href="#work" className="hero-cta">
-              {hero.cta1} ↓
-            </a>
             <a href={`mailto:${site.email}`} className="hero-cta">
               {hero.cta2} →
             </a>
@@ -29,7 +26,7 @@ export default function App() {
         </section>
 
         {/* 01 — About */}
-        <section className="section container" id="about">
+        <section className="section container">
           <p className="section-eyebrow">01</p>
           <h2 className="section-heading">About</h2>
           <div className="about-grid">
@@ -49,7 +46,7 @@ export default function App() {
         </section>
 
         {/* 02 — Education */}
-        <section className="section container" id="education">
+        <section className="section container">
           <p className="section-eyebrow">02</p>
           <h2 className="section-heading">Education</h2>
           <div>
@@ -64,7 +61,7 @@ export default function App() {
         </section>
 
         {/* 03 — Toolkit */}
-        <section className="section container" id="skills">
+        <section className="section container">
           <p className="section-eyebrow">03</p>
           <h2 className="section-heading">Toolkit</h2>
           <div className="toolkit-grid">
@@ -82,7 +79,7 @@ export default function App() {
         </section>
 
         {/* 04 — Experience */}
-        <section className="section container" id="experience">
+        <section className="section container">
           <p className="section-eyebrow">04</p>
           <h2 className="section-heading">Experience</h2>
           <div>
@@ -115,7 +112,7 @@ export default function App() {
         </section>
 
         {/* 05 — Selected Work */}
-        <section className="section container" id="work">
+        <section className="section container">
           <p className="section-eyebrow">05</p>
           <h2 className="section-heading">Selected work</h2>
           <div>
@@ -141,7 +138,7 @@ export default function App() {
         </section>
 
         {/* 06 — Contact */}
-        <section className="contact-section container" id="contact">
+        <section className="contact-section container">
           <p className="section-eyebrow">06</p>
           <h2 className="section-heading">Let's work together</h2>
           <a href={`mailto:${site.email}`} className="contact-email">
