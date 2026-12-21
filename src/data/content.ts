@@ -10,7 +10,7 @@ export const site = {
 
 export const hero = {
   intro:
-    "I'm Umesh Shahi Thakuri, a software engineer with 30+ months of experience building cross-platform mobile applications. I care about clean architecture, performance, and delivering user-centric solutions.",
+    "I'm Umesh Shahi Thakuri — I design and build mobile apps that people actually enjoy using. Currently based in Kathmandu, shipping production software.",
   cta2: "Get in touch",
 } as const;
 
@@ -122,9 +122,9 @@ export const experience: Experience[] = [
 
 export const about = {
   intro:
-    "Software engineer with 30+ months of experience building cross-platform mobile apps and e-commerce platforms. I've shipped six production apps to the Play Store and led operational automation using Flutter, Supabase, Firebase, and .NET APIs.",
+    "Over the past 30+ months, I've shipped six production apps to the Play Store — from the OMS suite at Global Tech Nepal to e-commerce platforms at Inovaara Technologies. I work with Flutter, Supabase, and Firebase to build fast, reliable mobile experiences.",
   second:
-    "Currently at Inovaara Technologies working on scaling and integrations. Previously shipped the OMS suite at Global Tech Nepal. Based in Kathmandu, pursuing a B.IT at Amrit Science Campus.",
+    "I value clean architecture and thoughtful UI. Currently pursuing a B.IT at Amrit Science Campus. Always open to interesting collaborations.",
   facts: [
     { label: "Focus", value: "Cross-platform mobile apps" },
     { label: "Ships", value: "Clean UI · Fast · Reliable" },
@@ -137,7 +137,7 @@ export const toolkit = {
   "Languages": ["Dart"],
   "Frameworks": ["Flutter", "FlutterFlow"],
   "State Management": ["BLoC", "Provider", "GetX"],
-  "Backend & DB": ["Supabase", "PostgreSQL", "Firebase", "SQL Lite", ".NET APIs"],
+  "Backend & DB": ["Supabase", "PostgreSQL", "Firebase", "SQL Lite"],
   "Tools": ["Git", "Android Studio", "Google Analytics"],
 } as const;
 
