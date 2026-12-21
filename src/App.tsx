@@ -15,6 +15,7 @@ export default function App() {
         {/* Hero */}
         <section className="hero container">
           <h1 className="hero-heading">
+            <span className="sr-only">Umesh Shahi Thakuri — </span>
             Software<br />engineer.
           </h1>
           <p className="hero-intro">{hero.intro}</p>
