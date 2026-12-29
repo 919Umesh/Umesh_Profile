@@ -10,7 +10,7 @@ export const site = {
 
 export const hero = {
   intro:
-    "I'm Umesh Shahi Thakuri — I design and build mobile apps that people actually enjoy using. Currently based in Kathmandu, shipping production software.",
+    "I'm a software engineer — I design and build mobile apps that people actually enjoy using. Currently based in Kathmandu.",
   cta2: "Get in touch",
 } as const;
 
@@ -122,9 +122,8 @@ export const experience: Experience[] = [
 
 export const about = {
   intro:
-    "Over the past 30+ months, I've shipped six production apps to the Play Store — from the OMS suite at Global Tech Nepal to e-commerce platforms at Inovaara Technologies. I work with Flutter, Supabase, and Firebase to build fast, reliable mobile experiences.",
-  second:
-    "I value clean architecture and thoughtful UI. Currently pursuing a B.IT at Amrit Science Campus. Always open to interesting collaborations.",
+    "Over the past 30+ months, I've shipped six production apps to the Play Store — from the OMS suite at Global Tech Nepal to e-commerce platforms at Inovaara Technologies. I work with Flutter, Supabase, and Firebase to build fast, reliable mobile experiences. I value clean architecture and thoughtful UI. Always open to interesting collaborations.",
+  second: "",
   facts: [
     { label: "Focus", value: "Cross-platform mobile apps" },
     { label: "Ships", value: "Clean UI · Fast · Reliable" },
@@ -134,10 +133,11 @@ export const about = {
 } as const;
 
 export const toolkit = {
-  "Languages": ["Dart"],
-  "Frameworks": ["Flutter", "FlutterFlow"],
+  "Languages": ["Dart", "Go"],
+  "Frameworks": ["Flutter","Gin"],
   "State Management": ["BLoC", "Provider", "GetX"],
   "Backend & DB": ["Supabase", "PostgreSQL", "Firebase", "SQL Lite"],
+  "Architecture": ["Clean Architecture", "MVVM", "MVC"],
   "Tools": ["Git", "Android Studio", "Google Analytics"],
 } as const;
 
@@ -145,7 +145,7 @@ export const education = [
   {
     degree: "B.IT (Bachelor of Information Technology)",
     institution: "Amrit Science Campus, Lainchaur",
-    year: "Expected 2026",
+    year: "2026",
   },
   {
     degree: "+2 Science",

@@ -15,16 +15,24 @@ export default function App() {
         {/* Hero */}
         <section className="hero container">
           <h1 className="hero-heading">
-            <span className="sr-only">Umesh Shahi Thakuri — </span>
-            Software<br />engineer.
+            Umesh<br />Shahi Thakuri.
           </h1>
           <p className="hero-intro">{hero.intro}</p>
           <div className="hero-ctas">
-            <a href={`mailto:${site.email}`} className="hero-cta">
-              {hero.cta2} →
-            </a>
+            <button
+              type="button"
+              className="hero-cta"
+              onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
+            >
+              {hero.cta2} ↓
+            </button>
           </div>
         </section>
+
+        {/* Quote */}
+        <blockquote className="quote container">
+          "By watching a genius person's character, I feel proud to be an idiot."
+        </blockquote>
 
         {/* 01 — About */}
         <section className="section container">
@@ -33,7 +41,7 @@ export default function App() {
           <div className="about-grid">
             <div className="about-text">
               <p>{about.intro}</p>
-              <p>{about.second}</p>
+              {about.second && <p>{about.second}</p>}
             </div>
             <div className="about-facts">
               {about.facts.map((fact) => (
@@ -139,7 +147,7 @@ export default function App() {
         </section>
 
         {/* 06 — Contact */}
-        <section className="contact-section container">
+        <section className="contact-section container" id="contact">
           <p className="section-eyebrow">06</p>
           <h2 className="section-heading">Let's work together</h2>
           <a href={`mailto:${site.email}`} className="contact-email">
