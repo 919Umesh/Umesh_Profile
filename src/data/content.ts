@@ -29,7 +29,7 @@ export const projects: Project[] = [
     title: "Krayam",
     description:
       "E-commerce platform with scalable workflows, automated rider assignment, inbound inventory handling, order packing, and third-party payment integrations.",
-    url: "https://dev.krayam.com",
+    url: "https://krayam.com/",
   },
   {
     year: "2024",

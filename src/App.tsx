@@ -29,11 +29,6 @@ export default function App() {
           </div>
         </section>
 
-        {/* Quote */}
-        <blockquote className="quote container">
-          "By watching a genius person's character, I feel proud to be an idiot."
-        </blockquote>
-
         {/* 01 — About */}
         <section className="section container">
           <p className="section-eyebrow">01</p>
