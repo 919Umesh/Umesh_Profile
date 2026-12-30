@@ -354,6 +354,34 @@ ul {
   border-top: 1px solid var(--color-border);
 }
 
+/* Blog */
+
+.blog-card {
+  display: block;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--color-border);
+  transition: opacity 0.2s;
+}
+
+.blog-card:first-child {
+  border-top: 1px solid var(--color-border);
+}
+
+.blog-card:hover {
+  opacity: 0.7;
+}
+
+.blog-date {
+  font-size: 0.8rem;
+  color: var(--color-text-soft);
+  margin-bottom: 0.5rem;
+}
+
+.blog-loading {
+  font-size: 0.9rem;
+  color: var(--color-text-soft);
+}
+
 /* Education */
 
 .edu-item {

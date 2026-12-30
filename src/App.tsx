@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import {
   site,
   hero,
@@ -8,7 +9,45 @@ import {
   education,
 } from "./data/content";
 
+type MediumPost = {
+  title: string;
+  link: string;
+  pubDate: string;
+  description: string;
+};
+
+function useMediumPosts() {
+  const [posts, setPosts] = useState<MediumPost[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    fetch(
+      "https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@thakuriumesh919"
+    )
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.items) {
+          setPosts(
+            data.items.map((item: { title: string; link: string; pubDate: string; description: string }) => ({
+              title: item.title,
+              link: item.link,
+              pubDate: item.pubDate,
+              description: item.description
+                ?.replace(/<[^>]+>/g, "")
+                .slice(0, 150) + "…",
+            }))
+          );
+        }
+      })
+      .catch(() => setPosts([]))
+      .finally(() => setLoading(false));
+  }, []);
+
+  return { posts, loading };
+}
+
 export default function App() {
+  const { posts, loading } = useMediumPosts();
   return (
     <>
       <main>
@@ -141,9 +180,45 @@ export default function App() {
           </div>
         </section>
 
-        {/* 06 — Contact */}
-        <section className="contact-section container" id="contact">
+        {/* 06 — Blog */}
+        <section className="section container">
           <p className="section-eyebrow">06</p>
+          <h2 className="section-heading">Blog</h2>
+          {loading ? (
+            <p className="blog-loading">Loading articles…</p>
+          ) : posts.length > 0 ? (
+            <div>
+              {posts.map((post) => (
+                <a
+                  className="blog-card"
+                  key={post.link}
+                  href={post.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <p className="blog-date">
+                    {new Date(post.pubDate).toLocaleDateString("en-US", {
+                      year: "numeric",
+                      month: "short",
+                      day: "numeric",
+                    })}
+                  </p>
+                  <div className="project-title-row">
+                    <h3 className="project-title">{post.title}</h3>
+                    <span className="project-arrow">↗</span>
+                  </div>
+                  <p className="project-desc">{post.description}</p>
+                </a>
+              ))}
+            </div>
+          ) : (
+            <p className="blog-loading">No articles yet.</p>
+          )}
+        </section>
+
+        {/* 07 — Contact */}
+        <section className="contact-section container" id="contact">
+          <p className="section-eyebrow">07</p>
           <h2 className="section-heading">Let's work together</h2>
           <a href={`mailto:${site.email}`} className="contact-email">
             {site.email} →
